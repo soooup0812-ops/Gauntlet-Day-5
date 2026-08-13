@@ -1,4 +1,6 @@
 #pragma once
+
+#include <string>
 #include "Entity.hpp"
 
 class Orc : public Entity {
