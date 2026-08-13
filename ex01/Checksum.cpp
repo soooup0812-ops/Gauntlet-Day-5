@@ -1,9 +1,9 @@
 #include "Checksum.hpp"
 #include <iostream>
 
-unsigned Checksum::of(const std::string& compressed) {
+unsigned Checksum::of(const std::string& packed) {
     unsigned sum = 0;
-    for (char c : compressed) {
+    for (char c : packed) {
         sum += static_cast<unsigned>(c); //convert to ASCII value first
     }
     

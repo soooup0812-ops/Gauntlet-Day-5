@@ -4,5 +4,5 @@
 
 class Checksum{
 public:
-    unsigned of(const std::string& compressed);
+    unsigned of(const std::string& packed);
 };
